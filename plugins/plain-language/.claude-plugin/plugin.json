@@ -1,0 +1,7 @@
+{
+  "name": "plain-language",
+  "version": "1.0.0",
+  "description": "Makes Claude explain things in simple, instructive, direct language. Applies only to chat replies, not to code or files.",
+  "author": { "name": "theohogberg" },
+  "license": "MIT"
+}

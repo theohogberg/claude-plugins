@@ -1,0 +1,14 @@
+{
+  "name": "theohogberg-plugins",
+  "description": "Claude Code plugins by theohogberg.",
+  "owner": {
+    "name": "theohogberg"
+  },
+  "plugins": [
+    {
+      "name": "plain-language",
+      "source": "./plugins/plain-language",
+      "description": "Makes Claude explain things in simple, instructive, direct language. Applies only to chat replies, not to code or files."
+    }
+  ]
+}
